@@ -24,6 +24,8 @@ Before that I did tech lead work across client teams. And I spent four years rep
 
 |  |  |
 | --- | --- |
+| 🌘 [Night Shift](https://xiduzo.github.io/nightshift/) | Stop babysitting your agents. A workflow builder where a step can be an agent, run on your own machines. It asks you only what needs you. |
+| 🏭 [Building Agentic Factories](https://xiduzo.github.io/building-agentic-factories/) | A free, visual course on how work gets built by agents, from one model call to a whole factory. |
 | 🧩 [yourskills](https://yourskills.store) | A skill registry for AI agents. Your org's skills stay in your own git repo, we only hold the metadata. |
 | 🎙️ [yapyap](https://yap-yap.app) | A local-first (meeting) recorder. Own your voice again. |
 | 🎛️ [Microflow](https://microflow.tech) | A node-based editor for prototyping microcontroller interactions |
